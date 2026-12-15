@@ -1,0 +1,16 @@
+x = 1.5;
+y = 2.0;
+
+c = ((y*x^2 - 1)^2 / 2) * (cos(y)^2 - sin(x^2));
+
+i = c;
+j = fix(c);
+
+disp('c = ');
+disp(c);
+
+disp('i = ');
+disp(i);
+
+disp('j = ');
+disp(j);
